@@ -44,7 +44,7 @@ ln -s /path/to/dms-niri-screenshot ~/.config/DankMaterialShell/plugins/dms-niri-
 Then reload DMS:
 
 ```bash
-dms kill && dms run -d
+dms kill && hype run -d
 ```
 
 ## Requirements
